@@ -21,3 +21,4 @@ function getRandomMessage () {
 // Log function to console
 
 console.log(getRandomMessage());
+//  new branch created
